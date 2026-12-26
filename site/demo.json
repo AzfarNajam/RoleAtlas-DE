@@ -1,0 +1,174 @@
+{
+  "demo": true,
+  "updated": null,
+  "jobs": [
+    {
+      "id": "demo-0",
+      "company": "Nordlicht Labs",
+      "title": "Embedded Security Intern",
+      "city": "Hamburg",
+      "field": "Embedded",
+      "mode": "Hybrid",
+      "kinds": [
+        "Internship"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Early career"
+    },
+    {
+      "id": "demo-1",
+      "company": "Kernsignal",
+      "title": "Junior Security Analyst",
+      "city": "Berlin",
+      "field": "Security",
+      "mode": "Remote",
+      "kinds": [
+        "Full-time"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Early career"
+    },
+    {
+      "id": "demo-2",
+      "company": "Rheinwerk Digital",
+      "title": "Working Student – Cloud Security",
+      "city": "Cologne",
+      "field": "Security",
+      "mode": "Hybrid",
+      "kinds": [
+        "Working student"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Early career"
+    },
+    {
+      "id": "demo-3",
+      "company": "Orbitkey Systems",
+      "title": "Test Automation Engineer",
+      "city": "Munich",
+      "field": "Testing",
+      "mode": "On-site",
+      "kinds": [
+        "Full-time"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Unspecified"
+    },
+    {
+      "id": "demo-4",
+      "company": "Auen Networks",
+      "title": "Linux Support Specialist",
+      "city": "Leipzig",
+      "field": "Support",
+      "mode": "Remote",
+      "kinds": [
+        "Part-time"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Unspecified"
+    },
+    {
+      "id": "demo-5",
+      "company": "Linden Robotics",
+      "title": "Firmware Testing Intern",
+      "city": "Dresden",
+      "field": "Embedded",
+      "mode": "On-site",
+      "kinds": [
+        "Internship"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Early career"
+    },
+    {
+      "id": "demo-6",
+      "company": "Flusswerk",
+      "title": "Senior Platform Engineer",
+      "city": "Frankfurt",
+      "field": "Infrastructure",
+      "mode": "Hybrid",
+      "kinds": [
+        "Full-time"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Senior"
+    },
+    {
+      "id": "demo-7",
+      "company": "Pixelhafen",
+      "title": "Application Support Engineer",
+      "city": "Berlin",
+      "field": "Support",
+      "mode": "On-site",
+      "kinds": [
+        "Contract"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Unspecified"
+    },
+    {
+      "id": "demo-8",
+      "company": "Westbogen",
+      "title": "IAM Engineer",
+      "city": "Essen",
+      "field": "Security",
+      "mode": "Remote",
+      "kinds": [
+        "Full-time"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Unspecified"
+    },
+    {
+      "id": "demo-9",
+      "company": "Elbe Circuit",
+      "title": "Graduate Systems Engineer",
+      "city": "Hamburg",
+      "field": "Infrastructure",
+      "mode": "Hybrid",
+      "kinds": [
+        "Trainee"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Early career"
+    },
+    {
+      "id": "demo-10",
+      "company": "Wolkenwald",
+      "title": "Security Operations Intern",
+      "city": "Munich",
+      "field": "Security",
+      "mode": "On-site",
+      "kinds": [
+        "Internship"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Early career"
+    },
+    {
+      "id": "demo-11",
+      "company": "Talstern",
+      "title": "Software Test Engineer",
+      "city": "Bonn",
+      "field": "Testing",
+      "mode": "Remote",
+      "kinds": [
+        "Full-time"
+      ],
+      "date": null,
+      "url": null,
+      "level": "Unspecified"
+    }
+  ]
+}

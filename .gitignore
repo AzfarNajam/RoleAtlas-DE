@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/README.md
+!/SECURITY.md
+!/atlas.py
+!/test_atlas.py
+!/site/
+!/site/index.html
+!/site/style.css
+!/site/app.js
+!/site/terrain.svg
+!/site/demo.json
+!/snapshots/
+!/snapshots/board.png
+!/snapshots/mobile.png
+!/snapshots/detail.png

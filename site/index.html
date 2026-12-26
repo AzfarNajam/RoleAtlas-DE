@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoleAtlas DE · Security &amp; IT jobs</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header><nav><a href="./" class="brand"><svg viewBox="0 0 36 36" width="35" height="35" aria-hidden="true"><path fill="#115a54" d="M1 28 11 5 18 18 11 32Z"/><path fill="#31aa8e" d="M13 32 24 6 35 27 25 23Z"/><circle cx="17.5" cy="6" r="3.3" fill="#ff975f"/></svg>RoleAtlas <small>DE</small></a>
+<button id="explore" class="active">Explore</button><button id="saved"><i data-icon="save"></i>Saved <b id="total">0</b></button>
+<button id="info"><i data-icon="info"></i><span>About</span></button></nav></header>
+<main><section class="banner"><div class="eyebrow"><span></span> GERMANY &nbsp; / &nbsp; JOB EXPLORER</div><h1>Security &amp; IT jobs in Germany</h1>
+<p>Find your next role in cybersecurity, embedded systems and IT.</p>
+<form id="search"><label><i data-icon="search"></i><input id="query" type="search" placeholder="Job title, company or keyword" aria-label="Job title, company or keyword"></label>
+<label><i data-icon="pin"></i><select id="city" aria-label="Location"><option value="">All locations</option></select></label>
+<button>Search jobs</button></form></section>
+<div class="under"><span id="status" role="status">Reading listings…</span><button id="reload"><i data-icon="refresh"></i>Reload</button></div>
+<div class="layout"><aside><div class="filterhead"><h2>Filters</h2><button class="link" id="clear">Reset all</button></div><div id="facets"></div></aside>
+<section class="results"><div class="tools"><h2 id="count" aria-live="polite">Jobs</h2><button id="filter"><i data-icon="filter"></i>Filters</button>
+<label>Sort by <select id="sort"><option value="recent">Newest first</option><option value="early">Early career first</option><option value="alpha">Company A–Z</option></select></label></div>
+<div id="active"></div><div id="cards"></div><button hidden id="more">Show more jobs</button></section></div>
+<footer>RoleAtlas DE · Your saved jobs stay in this browser.<a href="https://www.arbeitnow.com/" target="_blank" rel="noopener noreferrer">Live source · Arbeitnow ↗</a></footer>
+</main><dialog aria-labelledby="modalHeading"><button id="close" aria-label="Close dialog">×</button><article></article></dialog></body></html>
