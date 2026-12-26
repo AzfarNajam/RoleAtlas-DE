@@ -20,9 +20,17 @@ This starts the **offline demo** at [127.0.0.1:8791](http://127.0.0.1:8791/). Al
 python atlas.py --live --open
 ```
 
-Live mode uses the [Arbeitnow public job API](https://www.arbeitnow.com/blog/job-board-api). No keys or paid services. The server checks up to five recent pages when the cache is six hours old and every six hours while it stays running. The active browser checks the local snapshot every minute. **Reload** reads the local snapshot without forcing an API call. To populate the cache once without starting a server, run `python atlas.py --refresh`.
+Live mode uses [Arbeitnow](https://www.arbeitnow.com/blog/job-board-api) and [Ashby public job postings](https://developers.ashbyhq.com/docs/public-job-posting-api) from Eye Security, SoSafe, DataGuard, Filigran and Enpal. No keys or paid services. The server checks up to five recent general pages and one request per employer when the cache is six hours old and every six hours while running. The browser checks the local snapshot every minute. **Reload** reads the local snapshot without forcing an API call. To populate the cache once without starting a server, run `python atlas.py --refresh`.
 
-A failed refresh preserves the last successful snapshot. Without a usable cache, the board shows a labeled demo. Dates refer to source records. Confirm availability, work location, eligibility and requirements with the employer before applying.
+### Find placements
+
+Select **Security internships**, **Remote security** or **Students & theses**, then narrow by keyword, city or job type. Quick searches reset other filters. A thesis under an internship contract appears in both groups. Remote security requires a German location signal and excludes hybrid and conditional arrangements. The city vocabulary is conservative and may miss smaller towns.
+
+**Security first** sorts by opportunity type, language signals, geography and seniority. It is independent of any personal profile. Unknown language is not evidence that German is optional. German and English search terms such as Praktikum and internship are mapped together.
+
+The local live view supplements automated sources with dated entries in `site/reviewed.json`. These include standing invitations. Recheck each employer page before applying. Entries disappear after 14 days unless manually reverified. A feed update never resets a manual review date. Review the destination domain before adding it to the client allowlist. Do not copy private notes or tracking links into this file.
+
+A completely failed refresh preserves the last successful snapshot. A partial failure keeps affected results marked stale for up to 24 hours at refresh time. With no cache the board shows a labeled demo. Dates refer to source records or a labeled review. Confirm availability, work location, eligibility and requirements with the employer before applying.
 
 ## How it works
 

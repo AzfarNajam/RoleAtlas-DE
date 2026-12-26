@@ -1,6 +1,7 @@
 from pathlib import Path
 import http.client
 import json
+import datetime as dt
 import socket
 import tempfile
 import threading
@@ -18,6 +19,60 @@ def fixture(**fields):
 
 
 class Checks(unittest.TestCase):
+    def test_security_terms_and_false_positives(self):
+        for title in ['Praktikum IT-Sicherheit','Intern Digital Forensics','Praxissemester DevSecOps',
+                      'Pflichtpraktikum Informationssicherheit','Intern Identity and Access Management']:
+            job=atlas.parse(fixture(title=title))
+            self.assertEqual(job['field'],'Security')
+            self.assertIn('Internship',job['kinds'])
+            self.assertEqual(job['level'],'Early career')
+        for title in ['Fachkraft für Arbeitssicherheit','Manager Cyber Insurance','Security Guard']:
+            self.assertIsNone(atlas.parse(fixture(title=title)))
+        self.assertEqual(atlas.parse(fixture(title='Staff Cybersecurity Specialist'))['level'],'Senior')
+
+    def test_remote_signals(self):
+        for term,mode in [('Hybrid','Hybrid'),('No remote','On-site'),('Remote nach Absprache','By agreement')]:
+            self.assertEqual(atlas.parse(fixture(title='IT Security '+term))['mode'],mode)
+        self.assertFalse(atlas.parse(fixture(location='Remote'))['germany'])
+        self.assertTrue(atlas.parse(fixture(location='Remote Germany'))['germany'])
+        self.assertIsNone(atlas.parse(fixture(location='Switzerland')))
+
+    @patch('atlas.request')
+    def test_employer_scope(self,request):
+        url='https://jobs.ashbyhq.com/sosafe/00000000-0000-0000-0000-000000000000'
+        row=dict(isListed=True,jobUrl=url,location='Barcelona',title='Cyber Security Intern',
+                 employmentType='Intern',workplaceType='Remote',secondaryLocations=[dict(location='Berlin')])
+        request.return_value={'jobs':[row,dict(row,isListed=False),dict(row,secondaryLocations=[]),
+                                      dict(row,jobUrl=url+'/apply'),dict(row,jobUrl=url.replace('sosafe','other'))]}
+        jobs=list(atlas.employer_jobs('sosafe'))
+        self.assertEqual(len(jobs),1)
+        self.assertEqual(jobs[0]['city'],'Berlin')
+        self.assertIsNone(jobs[0]['date'])
+        with self.assertRaises(ValueError):
+            list(atlas.employer_jobs('../private'))
+
+    @patch('atlas.time.sleep')
+    @patch('atlas.employer_jobs',side_effect=TimeoutError)
+    def test_partial_outage(self,employer_jobs,sleep):
+        with tempfile.TemporaryDirectory() as work:
+            path=Path(work)/'board.json'
+            old=dict(atlas.parse(fixture()),provider='sosafe',checked=int(atlas.time.time())-80)
+            path.write_text(json.dumps(dict(jobs=[old],updated=old['checked'])))
+            atlas.refresh(path,lambda n:([fixture(url='https://www.arbeitnow.com/jobs/next')],False),['sosafe'])
+            result=json.loads(path.read_text())
+            self.assertEqual(result['failures'],['sosafe'])
+            self.assertTrue(result['jobs'][1]['stale'])
+
+    def test_review_expiration_and_duplicate(self):
+        with tempfile.TemporaryDirectory() as work:
+            path=Path(work)/'board.json'
+            directory=Path(work)/'reviews.json'
+            atlas.refresh(path,lambda n:([fixture()],False))
+            rec=dict(reviewed='2030-01-01',url='https://example.org/job',kinds=['Internship'])
+            directory.write_text(json.dumps([rec,rec]))
+            self.assertEqual(len(json.loads(atlas.snapshot(path,directory,dt.date(2030,1,14)))['jobs']),2)
+            self.assertEqual(len(json.loads(atlas.snapshot(path,directory,dt.date(2030,1,15)))['jobs']),1)
+
     def test_domain_and_mode(self):
         job = atlas.parse(fixture())
         self.assertEqual((job['field'], job['level'], job['mode'], job['kinds']),

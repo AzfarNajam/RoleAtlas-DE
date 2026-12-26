@@ -1,0 +1,145 @@
+[
+  {
+    "annotate": "https://jobs.ashbyhq.com/dataguard/916a880d-333f-4eef-bdc6-47c667f5cd4b",
+    "language": "German required",
+    "note": "Excellent German and English required. Check the experience or certification alternatives on the posting.",
+    "reviewed": "2026-12-26"
+  },
+  {
+    "company": "ilert",
+    "title": "Offensive Security Engineer · Red Team & AppSec",
+    "city": "Cologne",
+    "mode": "Hybrid",
+    "kinds": [
+      "Internship",
+      "Working student"
+    ],
+    "language": "English working language",
+    "note": "3–6 months or 16–20 hours per week. Regular Cologne attendance. Python or similar scripting, HTTP fundamentals and current enrollment. German is a bonus.",
+    "url": "https://join.com/companies/ilert/17033230-working-student-intern-offensive-security-engineer-red-team-and-appsec-f-m-x",
+    "reviewed": "2026-12-26"
+  },
+  {
+    "company": "Noelscher Consulting",
+    "title": "Embedded Security · Internship or thesis",
+    "city": "Ulm",
+    "mode": "Unspecified",
+    "kinds": [
+      "Internship",
+      "Working student",
+      "Part-time",
+      "Thesis"
+    ],
+    "language": "English mentioned",
+    "note": "Standing invitation for embedded testing, research and lab work. Part-time work requires at least 16 hours per week. Confirm placement dates and whether a thesis topic is available.",
+    "url": "https://noelscher.com/careers/working-student/",
+    "reviewed": "2026-12-26"
+  },
+  {
+    "company": "Reinhausen",
+    "title": "Praktikum · Cybersecurity in Embedded Systems",
+    "city": "Regensburg",
+    "mode": "Unspecified",
+    "kinds": [
+      "Internship"
+    ],
+    "language": "Language unconfirmed",
+    "note": "Summer semester 2027. Embedded Linux, secure updates, Git, basic networking and scripting. C/C++, systemd or Yocto are desirable. Check duration and enrollment requirements.",
+    "url": "https://career.reinhausen.com/12178-praktikant-im-bereich-cybersecurity-in-embedded-systems-m-w-d/de/job.html",
+    "reviewed": "2026-12-26"
+  },
+  {
+    "company": "SAP",
+    "title": "Master Thesis · Forensic Strategy in Sovereign Environments",
+    "city": "St. Leon-Rot",
+    "mode": "Hybrid",
+    "kinds": [
+      "Thesis",
+      "Internship"
+    ],
+    "language": "English B2",
+    "note": "Thesis offered under an internship contract. Cybersecurity enrollment and interest in incident management or digital forensics. Confirm timing and university approval. REF4325H.",
+    "url": "https://jobs.sap.com/en/jobs/744000167009778/master-thesis-student-fmd-enhance-forensic-strategy-in-sovereign-environment/",
+    "reviewed": "2026-12-26"
+  },
+  {
+    "company": "KUBARO",
+    "title": "Praktikum IT-Sicherheit & Awareness",
+    "city": "Filderstadt",
+    "mode": "By agreement",
+    "kinds": [
+      "Internship"
+    ],
+    "language": "Language unconfirmed",
+    "note": "2 weeks to 3 months. Security checklists and risk communication. Remote work by arrangement only. Check compulsory or orientation status, working language and pay.",
+    "url": "https://kubaro.de/karriere/praktikum/praktikum-it-sicherheit/",
+    "reviewed": "2026-12-26"
+  },
+  {
+    "company": "VISS",
+    "title": "Working Student · Cyber Security Research",
+    "city": "Karlsruhe",
+    "mode": "Unspecified",
+    "kinds": [
+      "Working student",
+      "Part-time"
+    ],
+    "language": "English working language",
+    "note": "Test security hardware and document findings. Computer science or security studies and an interest in low-level systems. CTF experience is optional. Confirm lab attendance.",
+    "url": "https://viss.cc/careers",
+    "reviewed": "2026-12-26"
+  },
+  {
+    "company": "SecuSeek",
+    "title": "Working Student in AI and Cybersecurity",
+    "city": "Rheinbach",
+    "mode": "Unspecified",
+    "kinds": [
+      "Working student",
+      "Part-time"
+    ],
+    "language": "English applications accepted",
+    "note": "Start January 2027 or by arrangement. Prepare datasets and run security experiments. Linux and ML are helpful. Confirm workplace language and enrollment duration.",
+    "url": "https://secuseek.com/en/careers/working-student/",
+    "reviewed": "2026-12-26"
+  },
+  {
+    "company": "Mint Secure",
+    "title": "Cyber Security Consultant",
+    "city": "Germany",
+    "mode": "Remote",
+    "kinds": [],
+    "language": "Language unconfirmed",
+    "note": "Work from anywhere in Germany. Incident response, risk assessment and security architecture. A relevant degree or comparable qualification is required. Check client language and hours.",
+    "url": "https://mint-secure.de/en/careers/",
+    "reviewed": "2026-12-26"
+  },
+  {
+    "company": "M2 Cybersec",
+    "title": "Praktikum Pentesting",
+    "city": "Germany",
+    "mode": "Remote",
+    "kinds": [
+      "Internship"
+    ],
+    "language": "German B2–C1",
+    "note": "Unpaid compulsory internship only. English B2 and German B2–C1 required. Voluntary internships are currently unavailable.",
+    "url": "https://m2cybersec.de/karriere/praktikum-pentesting/",
+    "reviewed": "2026-12-26"
+  },
+  {
+    "company": "secida",
+    "title": "Praktikum Cyber Security · IAM and Azure",
+    "city": "Berlin / Essen / Bad Homburg",
+    "mode": "Unspecified",
+    "kinds": [
+      "Internship",
+      "Full-time",
+      "Part-time"
+    ],
+    "language": "Fluent German",
+    "note": "Business-fluent German and English required. Check degree stage, mandatory placement or graduate orientation eligibility and travel.",
+    "url": "https://secida.jobs.personio.de/job/1494000",
+    "reviewed": "2026-12-26"
+  }
+]

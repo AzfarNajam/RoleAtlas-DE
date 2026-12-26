@@ -4,7 +4,7 @@ RoleAtlas is for local use by one trusted desktop user. The server binds to loop
 
 ## Data flow and threat model
 
-* Spoofing. Live mode uses HTTPS with certificate checks, a fixed origin, public address checks and no redirect following. Listings may still be inaccurate.
+* Spoofing. Live mode uses HTTPS with certificate checks, fixed Arbeitnow and Ashby origins, public address checks and no redirect following. Only listed Ashby jobs on the configured boards are considered. Manually reviewed destinations use a separate browser allowlist. The server never fetches individual employer links. Listings may still be inaccurate.
 * Tampering. Treat source fields as data. Enforce size limits, a restricted URL format and an exact server file list. Only use trusted local files and a private writable directory. Cache replacement is atomic.
 * Repudiation. The board does not perform transactions. Only the source and snapshot time are displayed. No application is recorded or sent.
 * Disclosure. The server stores selected public listing metadata in an ignored cache. The browser stores bookmarked listing IDs. Clear site data to erase bookmarks. Other processes on the same host may access the loopback feed. Live requests expose the client IP to the provider. External links open only on user action.
